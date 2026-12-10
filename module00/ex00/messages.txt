@@ -1,0 +1,43 @@
+MESSAGE 1:
+
+-Tool used: Claude
+
+-Original prompt: "write me an email for my boss"
+
+-Result: Claude couldn't write anything specific, so it asked what the email was about and what tone to use. After you answered only the tone (formal) and gave no topic, it produced three generic templates (leave request, status update, meeting request) full of placeholders like [Boss's Name] and [Start Date]. Usable as a starting point, but you'd still have to rewrite most of it.
+
+-Improved prompt: "I'm a Project manager at Lumio, Lumio company is moving its headquarters to the planet Magrathea, and you have decided to follow: you are moving in 5 weeks. My manager is Marek. Write a professional and friendly email to Marek asking for clarification about the relocation arrangements. Please ask about: the exact moving date and time; what employees need to prepare; whether the company covers relocation expenses; any important deadlines or documents; how to deal with the AUBE lamp launch for Bazar Betelgeuse (35 shops, planned in 6 weeks, nothing going to plan). Keep the email concise, polite, and professional."
+
+-Result: One complete, ready-to-send email addressed to Marek, covering all five points, with a subject line and a signature as Project Manager at Lumio. Only your name needed adding.
+
+-What made the difference: Clear context, a named recipient, specific content, defined tone and length, and a detailed problem helped Claude produce an accurate, professional email.
+
+
+MESSAGE 2:
+
+-Tool used: Claude
+
+-Original prompt: "dinner idea"
+
+-Result: Three generic options (chicken shawarma bowls, shakshuka, creamy pasta). They were reasonable, but they weren't tailored to anyone: no portions, no kid-friendliness, and no way to know whether they fit the time or effort available.
+
+-Improved prompt: "I'm a parent with two children aged 9 and 6. I need a quick dinner for my family of four. I am busy preparing to move house, so suggest something easy that takes less than 30 minutes."
+
+-Result: One focused recipe, a one-pot cheesy chicken pasta. It was scaled for 4 people, took about 25 minutes, needed minimal cleanup, and came with kid-specific tips and moving-week shortcuts, all as an adjustable recipe card.
+
+What made the difference: Knowing the family size and children’s ages, time limit, busy situation, and request for one easy dinner helped produce a practical, kid-friendly recipe with minimal effort and cleanup.
+
+
+MESSAGE 3:
+
+-Tool used: Claude
+
+-Original prompt:"explain pensions"
+
+-Result: A general explanation with a comparison table of defined benefit vs defined contribution pensions, a worked investment example with large numbers, and practical tips about fees and employer matching. Accurate, but too technical and generic: it was written for an adult investor, not for any particular person or situation.
+
+-Improved prompt: "Explain pensions simply to my 9-year-old, who is asking me why their grandmother doesn't work any more."
+
+-Result:A short, warm explanation a child can follow: Grandma worked for many years and earned a rest, a bit of her pay was saved in a "piggy bank" each month (with help from her company and the government), and that piggy bank now pays her every month. It ended with a link to the child's own future, plus two easy answers to likely follow-up questions.
+
+-What made the difference: Naming the audience (a 9-year-old) and the real situation behind the question (why grandma doesn't work) turned a generic adult lecture into a simple, relatable story with the right vocabulary, length, and tone.
